@@ -1,7 +1,6 @@
 ## How does ReaCoMa work?
 
-ReaCoMa works by leveraging the ReaScript API. Lua scripts manage the outputs of the FluCoMa command line tools by asking them to operate on the media items created and stored in the REAPER session. When slices are made, or new outputs are created they are automatically 
-
+ReaCoMa works by leveraging the ReaScript API. Lua script function as bridges between the FluCoMa command line tools and ask them to operate on the media items created and stored in the REAPER session. When slices are made, or new outputs are created by these command-line tools, they are automatically inserted or used to update the REAPER session. The following steps describe roughly how the lifecycle of a ReaCoMa script works:
 
 1. Lua script is executed
 2. GUI is launched
@@ -13,16 +12,23 @@ ReaCoMa works by leveraging the ReaScript API. Lua scripts manage the outputs of
 
 ## How do I run a script?
 
-Once ReaCoMa has been installed properly (see [installation](https://github.com/ReaCoMa/ReaCoMa-2.0/wiki/installation)) the ReaCoMa scripts are available directly within the source code, following the convention of fluid-*.lua. If you used the automatic installation method, ReaCoMa will be in a default location.
-
-
+Once ReaCoMa has been installed properly (see [installation](https://github.com/ReaCoMa/ReaCoMa-2.0/wiki/installation)) the ReaCoMa scripts are available directly within the source code following the convention of fluid-*.lua. If you used the automatic installation method, ReaCoMa will be in the `Scripts` directory in the REAPER "Resource Path". 
 
 ## How do I use the interface?
 
+The interface for ReaCoMa offers range inputs for manipulating the parameters of the process that will be executed. When you want to perform the slicing or decomposition process you can press the appropriate button at the top of the interface or press enter.
+
+Some people, myself included find editing the sliders tedious. You can use tab and the keyboard to edit the parameters with more precision.
+
 ## What files does ReaCoMa install?
 
-1. ReaCoMa folder. If you used the manual installation method you will have put this wherever you wanted to. If you used the manual installation it will be in the "Resource Path". You can find this by going to Options -> Show Resource Path.
+1. ReaCoMa folder. If you used the manual installation method you will have put this wherever you wanted to. If you used the automatic installation it will be in the "Resource Path". You can find this by going to Options -> Show Resource Path.
 
-![Resource Path](./assets/resource-path.jpg)
+<p align="center">
+<img src="assets/resource-path.jpg" width="25%" height="25%">
+</p>
 
-2. 
+
+2. ReaImGui Shared library. This is located in the "Resource Path" in the "UserPlugins" folder.
+
+3. FluCoMa executables. If you used the manual installation method you will have put this wherever you wanted to. If you used the automatic installation method it will be in the /bin folder inside the ReaCoMa folder. The ReaCoMa folder is in the `Scripts` directory inside the "Resource Path".
