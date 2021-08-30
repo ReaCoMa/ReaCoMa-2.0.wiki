@@ -25,7 +25,7 @@ Some people, myself included find editing the sliders tedious. You can use tab a
 1. ReaCoMa folder. If you used the manual installation method you will have put this wherever you wanted to. If you used the automatic installation it will be in the "Resource Path". You can find this by going to Options -> Show Resource Path.
 
 <p align="center">
-<img src="assets/resource-path.jpg" width="25%" height="25%">
+<img src="assets/resource-path.jpg" width="80%" height="80%">
 </p>
 
 
