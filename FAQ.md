@@ -14,6 +14,12 @@ ReaCoMa works by leveraging the ReaScript API. Lua script function as bridges be
 
 Once ReaCoMa has been installed properly (see [installation](https://github.com/ReaCoMa/ReaCoMa-2.0/wiki/installation)) the ReaCoMa scripts are available directly within the source code following the convention of fluid-*.lua. If you used the automatic installation method, ReaCoMa will be in the `Scripts` directory in the REAPER "Resource Path". 
 
+## It's annoying to have to run an action to run a script. How can I make this easier?
+
+You can bind individual scripts to custom actions in REAPER. I've provided instructions for how to do this in the ReaComa 1.0 tutorial video series. The link to that video is here:
+
+https://youtu.be/ejQu06GDDXE?t=28
+
 ## How do I use the interface?
 
 The interface for ReaCoMa offers range inputs for manipulating the parameters of the process that will be executed. When you want to perform the slicing or decomposition process you can press the appropriate button at the top of the interface or press enter.
@@ -27,7 +33,6 @@ Some people, myself included find editing the sliders tedious. You can use tab a
 <p align="center">
 <img src="assets/resource-path.jpg" width="80%" height="80%">
 </p>
-
 
 2. ReaImGui Shared library. This is located in the "Resource Path" in the "UserPlugins" folder.
 
