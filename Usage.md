@@ -1,5 +1,3 @@
-# Usage
-
 ReaCoMa 2.0 is very similar to its version 1.0 counterpart in terms of usage. The most concise way to show how to use it is shown in the tutorial video below.
 
 https://youtu.be/HcF_lssW2Tg?t=188
