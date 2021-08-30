@@ -2,6 +2,8 @@ Welcome to the ReaCoMa 2.0 Wiki. Below you find links to the main sections.
 
 [Installation Steps](https://github.com/ReaCoMa/ReaCoMa-2.0/wiki/installation)
 
+[Usage](https://github.com/ReaCoMa/ReaCoMa-2.0/wiki/Usage)
+
 [Frequently Asked Questions (FAQ)](https://github.com/ReaCoMa/ReaCoMa-2.0/wiki/FAQ)
 
 # Questions?

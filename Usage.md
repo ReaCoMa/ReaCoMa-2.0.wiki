@@ -9,3 +9,5 @@ In the image below the fluid-nmf.lua script has been run. I've used the default 
 <p align="center">
 <img src="assets/execute-script.jpg" width="80%" height="80%">
 </p>
+
+I've also provided some tips for optimising your interactions with the interface in [this section](https://github.com/ReaCoMa/ReaCoMa-2.0/wiki/FAQ#its-annoying-to-have-to-run-an-action-to-run-a-script-how-can-i-make-this-easier) of the FAQ.
