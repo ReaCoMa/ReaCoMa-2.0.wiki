@@ -20,11 +20,22 @@ You can bind individual scripts to custom actions in REAPER. I've provided instr
 
 https://youtu.be/ejQu06GDDXE?t=28
 
-## How do I use the interface?
+## You keep mentioning the "Resource Path". What is it?
+
+The resource path is a location REAPER sets aside to manage extensions, scripts, preferences and lots of different aspects of the REAPER installation. I preference installing and modifying ReaCoMa within the bounds of the Resource Path for two reasons.
+
+1. If you want to uninstall or update ReaCoMa, it is easy to locate the files.
+2. Files, scripts and other assets are less likely to be moved or deleted by other programs.
+
+## How do I use the ReaCoMa interface?
 
 The interface for ReaCoMa offers range inputs for manipulating the parameters of the process that will be executed. When you want to perform the slicing or decomposition process you can press the appropriate button at the top of the interface or press enter.
 
-Some people, myself included find editing the sliders tedious. You can use tab and the keyboard to edit the parameters with more precision.
+Some people, myself included find editing the sliders tedious. You can use TAB and the keyboard to edit the parameters with more precision. Repeatedly pressing TAB will cycle through the different parameters.
+
+<p align="center">
+<img src="assets/tab-editing.jpg" width="80%" height="80%">
+</p>
 
 ## What files does ReaCoMa install?
 
