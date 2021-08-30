@@ -1,8 +1,12 @@
-Welcome to the ReaCoMa 2.0 Wiki. Below you find links to sections which might be of interest. 
+Welcome to the ReaCoMa 2.0 Wiki. Below you find links to the main sections.
 
 [Frequently Asked Questions](https://github.com/ReaCoMa/ReaCoMa-2.0/wiki/FAQ)
 
 [Installation Steps](https://github.com/ReaCoMa/ReaCoMa-2.0/wiki/installation)
+
+# Questions?
+
+If you have any trouble installing Reacoma 2, or find something which you think is a bug, feel free to send me an email at reacoma@jamesbradbury.xyz or to file a GitHub issue.
 
 # Acknowledgments
 
