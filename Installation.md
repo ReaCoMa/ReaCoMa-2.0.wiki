@@ -14,13 +14,10 @@ For windows you can run:
 # Manual Installation
 
 ## Step 1 (Downloading ReaCoMa)
-Step 1 is to download ReaCoMa 2.0 from [here](https://github.com/ReaCoMa/ReaCoMa-2.0/archive/refs/heads/main.zip)
-After you have done this keep the folder which you just downloaded in a safe place that won't need to be moved.
-
-It does not matter where it goes, only that you know how to find it later.
+Step 1 is to download ReaCoMa 2.0 from [here](https://github.com/ReaCoMa/ReaCoMa-2.0/archive/refs/heads/main.zip). Keep the folder that you just downloaded in a safe place that won't need to be moved. It does not matter where it goes, only that you know how to find it later.
 
 ## Step 2 (Install ReaImGui)
-Step 2 is to download the ReaImGui library. This is the engine which powers the new interface of ReaCoMa 2.0.
+Step 2 is to download the ReaImGui library. This is the engine which powers the interface of ReaCoMa 2.0.
 
 There are **two** ways that you can manage the installation of the ReaImGui library, each with their own set of pros and cons. Ultimately, all you need to do is have the correct version of the shared library in REAPER's UserPlugins folder. Choose **ONE** of the following methods.
 
@@ -42,7 +39,7 @@ This method means you don't need to install or use ReaPack, which can be much mo
 3. Once you've downloaded this shared/dynamic library move it to your UserPlugins folder. Unless you already know the path, the easiest way to find this is to click the options menu in REAPER, and to then follow the link to the "resource path".
 4. Restart REAPER.
 
-## Step 3 (Command line tools)
+## Step 3 (Command-line Tools)
 You'll also need to have the command line tools available somewhere on your computer. If you already have them from a previous ReaCoMa 1.0 install, then you won't need to do this again. However, if you are new:
 
 1. Download the appropriate build from https://www.flucoma.org/download/
@@ -53,11 +50,3 @@ You'll also need to have the command line tools available somewhere on your comp
 The final stage of this process is to run any of the ReaCoMa 2 scripts.
 
 If you have any trouble installing Reacoma 2, or find something which you think is a bug, feel free to send me an email at reacoma@jamesbradbury.xyz or to file a github issue.
-
-# Acknowledgments
-
-Thank you to Pierre Alexandre Tremblay for providing much advice through the process of developing ReaCoMa. The command line tools themselves are not my own work, but a product of the FluCoMa project. Part of this work was funded by the Huddersfield Creative Coding Lab.
-
-https://www.flucoma.org
-
-*Thank you to Niamh Dell for the sleeping reaper logo*
