@@ -16,6 +16,8 @@ For windows you can run:
 ## Step 1 (Downloading ReaCoMa)
 Step 1 is to download ReaCoMa 2.0 from [here](https://github.com/ReaCoMa/ReaCoMa-2.0/archive/refs/heads/main.zip). Keep the folder that you just downloaded in a safe place that won't need to be moved. It does not matter where it goes, only that you know how to find it later.
 
+This folder contains the ReaCoMa scripts.
+
 ## Step 2 (Install ReaImGui)
 Step 2 is to download the ReaImGui library. This is the engine which powers the interface of ReaCoMa 2.0.
 
@@ -47,6 +49,12 @@ You'll also need to have the command line tools available somewhere on your comp
 
 ## Step 4 (Run a script!)
 
-The final stage of this process is to run any of the ReaCoMa 2 scripts.
+The final stage of this process is to run any of the ReaCoMa 2 scripts. To do this, open the action menu in REAPER (Shift + /) and select `ReaScript: Run ReaScript (EEL2 or lua)...`. Then select any of the scripts named like fluid-nmf.lua, fluid-noveltyslice.lua, for example. These scripts are found inside the ReaCoMa-2.0 folder which was downloaded in Step 1.
 
-If you have any trouble installing Reacoma 2, or find something which you think is a bug, feel free to send me an email at reacoma@jamesbradbury.xyz or to file a github issue.
+If you used the automatic installation method then the ReaComa folder will be in the REAPER "Resource Path".
+
+If you used the manual installation method then you will have chosen the download location of the ReaCoMa 2.0 code. The scripts will be inside this location.
+
+If you used the manual installation method you will be prompted to select the location of the FluCoMa command-line executables which were downloaded in Step 3.
+
+
