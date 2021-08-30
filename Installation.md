@@ -11,6 +11,8 @@ For windows you can run:
 
 `Invoke-WebRequest -Uri https://git.io/JEwUO -OutFile install_reacoma.ps1 && ./install_reacoma.ps1 && Remove-Item install_reacoma.ps1`
 
+Once you've run these commands you should read the [Usage](https://github.com/ReaCoMa/ReaCoMa-2.0/wiki/Usage) section.
+
 # Manual Installation
 
 ## Step 1 (Downloading ReaCoMa)
