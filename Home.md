@@ -8,7 +8,7 @@ Welcome to the ReaCoMa 2.0 Wiki. Below you find links to the main sections.
 
 # Questions?
 
-If you have any trouble installing Reacoma 2, or find something which you think is a bug, feel free to send me an email at reacoma@jamesbradbury.xyz or to file a GitHub issue.
+If you have any trouble installing Reacoma 2, or find something which you think is a bug, feel free to send me an email at reacoma@jamesbradbury.net or file a GitHub issue.
 
 # Acknowledgments
 
