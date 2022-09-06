@@ -1,4 +1,4 @@
-
+<!-- 
 # Automatic Installation
 
 ReaCoMa 2.0 can be installed relatively automatically by running one of the scripts (depending on your OS) I have prepared.
@@ -13,7 +13,7 @@ For windows you can run:
 
 Once you've run either of these you should read the [Usage](https://github.com/ReaCoMa/ReaCoMa-2.0/wiki/Usage) section.
 
-These scripts perform the manual installation steps and will download any dependencies that are required. For a list of files which are downloaded in this process (if you want to delete them later) see [this FAQ](https://github.com/ReaCoMa/ReaCoMa-2.0/wiki/FAQ#what-files-does-reacoma-install) question.
+These scripts perform the manual installation steps and will download any dependencies that are required. For a list of files which are downloaded in this process (if you want to delete them later) see [this FAQ](https://github.com/ReaCoMa/ReaCoMa-2.0/wiki/FAQ#what-files-does-reacoma-install) question. -->
 
 # Manual Installation
 
