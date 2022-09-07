@@ -11,7 +11,7 @@ Run the following command in your terminal:
 
 ## Windows
 
-`Invoke-WebRequest -Uri https://t.ly/eIUk -OutFile install_reacoma.ps1 && ./install_reacoma.ps1 && Remove-Item install_reacoma.ps1`
+`Invoke-WebRequest -Uri https://t.ly/eIUk -OutFile install_reacoma.ps1; install_reacoma.ps1; Remove-Item install_reacoma.ps1`
 
 ## Post Script
 
