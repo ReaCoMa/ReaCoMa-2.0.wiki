@@ -7,11 +7,11 @@ ReaCoMa 2.0 can be installed relatively automatically by running one of the scri
 
 Run the following command in your terminal:
 
-`curl -sL https://reacoma-unix.jamesbradbury.net | sh`
+`curl -sL https://t.ly/lS-B | sh`
 
 ## Windows
 
-`Invoke-WebRequest -Uri https://reacoma-win.jamesbradbury.net -OutFile install_reacoma.ps1 && ./install_reacoma.ps1 && Remove-Item install_reacoma.ps1`
+`Invoke-WebRequest -Uri https://t.ly/eIUk -OutFile install_reacoma.ps1 && ./install_reacoma.ps1 && Remove-Item install_reacoma.ps1`
 
 ## Post Script
 
