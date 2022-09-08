@@ -7,7 +7,7 @@ ReaCoMa 2.0 can be installed relatively automatically by running one of the scri
 
 Run the following command in your terminal:
 
-`curl -sL https://t.ly/lS-B | sh`
+`curl -sL unix.reacoma.xyz | sh`
 
 ## Windows
 
