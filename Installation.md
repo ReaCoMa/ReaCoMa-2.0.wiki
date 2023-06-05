@@ -47,7 +47,11 @@ This method means you don't need to install or use ReaPack, which can be much mo
 3. Once you've downloaded this shared/dynamic library move it to your UserPlugins folder. Unless you already know the path, the easiest way to find this is to click the options menu in REAPER, and to then follow the link to the "Resource Path".
 4. Restart REAPER.
 
-## Step 3 (Command-line Tools)
+## Optional Step 3 (Command-line Tools)
+
+> **Warning**
+> This step is optional. The distributed ReaCoMa versions now come with bundled command-line tools.
+
 You'll also need to have the command line tools available somewhere on your computer. These are actually bundled with the GitHub releases, however if you manage your own installation entirely you'll need to get these yourself.
 
 1. Download the most recent build from https://www.flucoma.org/download
