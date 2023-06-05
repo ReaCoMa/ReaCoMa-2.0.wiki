@@ -49,8 +49,7 @@ This method means you don't need to install or use ReaPack, which can be much mo
 
 ## Optional Step 3 (Command-line Tools)
 
-> **Warning**
-> This step is optional. The distributed ReaCoMa versions now come with bundled command-line tools.
+> ⚠️ **Warning**! This step is optional. The distributed ReaCoMa versions now come with bundled command-line tools.
 
 You'll also need to have the command line tools available somewhere on your computer. These are actually bundled with the GitHub releases, however if you manage your own installation entirely you'll need to get these yourself.
 
