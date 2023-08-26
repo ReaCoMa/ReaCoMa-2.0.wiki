@@ -1,5 +1,3 @@
-# Configuration with reacoma.ini
-
 ReaCoMa can be configured in some key ways using a `reacoma.ini` file. This file has to exist in a specific location, and has to conform to a certain format to work. It can be used to modify how ReaCoMa functions, such as determining which [FluCoMa CLI Binaries](https://github.com/flucoma/flucoma-cli) get used to process audio files and where the default location is for files that are created by ReaCoMa.
 
 ## Location of reacoma.ini
