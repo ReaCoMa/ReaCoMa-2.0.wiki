@@ -4,6 +4,8 @@ Welcome to the ReaCoMa 2.0 Wiki. Below you find links to the main sections.
 
 [Usage](https://github.com/ReaCoMa/ReaCoMa-2.0/wiki/Usage)
 
+[reacoma.ini](https://github.com/ReaCoMa/ReaCoMa-2.0/wiki/Configuration-through-reacoma.ini)
+
 [Frequently Asked Questions (FAQ)](https://github.com/ReaCoMa/ReaCoMa-2.0/wiki/FAQ)
 
 # Questions?
