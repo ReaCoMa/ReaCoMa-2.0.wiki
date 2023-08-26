@@ -25,7 +25,7 @@ These scripts perform the manual installation steps and will download any depend
 Step 1 is to download ReaCoMa 2.0 from the [releases page](https://github.com/ReaCoMa/ReaCoMa-2.0/releases/). The ReaCoMa 2.0 folder from the release asset should be copied to somewhere memorable on disk. 
 
 ## Step 2 (Install ReaImGui)
-Step 2 is to download the ReaImGui library. This is the engine which powers the interface of ReaCoMa 2.0.
+Step 2 is to download the [ReaImGui](https://github.com/cfillion/reaimgui) library. This is the engine which powers the interface of ReaCoMa 2.0.
 
 There are **two** ways that you can manage the installation of the ReaImGui library, each with their own set of pros and cons. Ultimately, all you need to do is have the correct version of the shared library in REAPER's UserPlugins folder. Choose **ONE** of the following methods.
 
