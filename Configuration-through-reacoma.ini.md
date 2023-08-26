@@ -18,6 +18,7 @@ The `reacoma.ini` file is a typical [ini format](https://en.wikipedia.org/wiki/I
 
 ```ini
 [reacoma]
+output=source #files are output to the same location as the source
 output=media # files are output to the REAPER Media folder
 output=/Users/james/Documents/reacoma-output #files are output to this folder. It MUST exist.
 binaries=/usr/local/bin/flucoma # a custom location for the FluCoMa CLI Binaries
