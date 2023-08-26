@@ -31,7 +31,7 @@ There are **two** ways that you can manage the installation of the ReaImGui libr
 
 ### Method 1 (ReaPack)
 
-ReaPack is a package manager for REAPER. If you've never used it before, it is a tool for simplifying the installation, updating and management REAPER extensions and scripts.
+[ReaPack](https://reapack.com/) is a package manager for REAPER. If you've never used it before, it is a tool for simplifying the installation, updating and management REAPER extensions and scripts.
 
 1. Go to "manage repositories" and make sure you are subscribed to the ReaTeam extensions.
 2. Go to "browse packages" and search for ReaImGui by Christian Fillion. 
