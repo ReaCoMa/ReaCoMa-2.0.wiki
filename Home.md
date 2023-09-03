@@ -1,10 +1,12 @@
 Welcome to the ReaCoMa 2.0 Wiki. Below you find links to the main sections.
 
-[Installation Steps](https://github.com/ReaCoMa/ReaCoMa-2.0/wiki/installation)
+[Manual Installation](https://github.com/ReaCoMa/ReaCoMa-2.0/wiki/Manual-installation)
+
+[ReaPack Installation](https://github.com/ReaCoMa/ReaCoMa-2.0/wiki/Reapack-installation)
 
 [Usage](https://github.com/ReaCoMa/ReaCoMa-2.0/wiki/Usage)
 
-[reacoma.ini](https://github.com/ReaCoMa/ReaCoMa-2.0/wiki/Configuration-through-reacoma.ini)
+[Configuration of ReaCoMa through reacoma.ini](https://github.com/ReaCoMa/ReaCoMa-2.0/wiki/Configuration-through-reacoma.ini)
 
 [Frequently Asked Questions (FAQ)](https://github.com/ReaCoMa/ReaCoMa-2.0/wiki/FAQ)
 
